@@ -1,0 +1,24 @@
+info:
+  name: items_create
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{url}}/api/items"
+  body:
+    type: json
+    data: |-
+      {
+        "title": "iPhone 77",
+        "description": "Новый iPhone 17 в идеальном состоянии, все аксессуары в комплекте",
+        "price": 70000,
+        "imageUrl": "https://example.com/iphone.jpg"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
